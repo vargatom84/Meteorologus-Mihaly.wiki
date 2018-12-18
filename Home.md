@@ -35,6 +35,7 @@ Ha az állomás nem kapcsol be, kérjük ellenőrizze az áramellátáshoz szük
 Ha az alkalmazás nem indulna el, kérjük ellenőrizze, hogy az "Idojaras_allomas.py" nevű állomány elérhető-e az alábbi elérésen: /home/pi/Documents/
 Manuális indításra a `sudo python /home/pi/Documents/Idojaras_allomas.py` paranccsal van lehetőség terminalon keresztül.
 /home/pi/Documents/ mappában kell lennie az alkalmazás logojának is images.gif néven.
+Ha a felhasználói felületen a "Nem erkezett adat a szenzortol!" üzenet jelenik meg, kérjük ellenőrizze a szenzor csatlakozását.
 
 **Hibabejelentés**
 
